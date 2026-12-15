@@ -9,6 +9,13 @@ a list inside one sentence (includes), a named tool (tag) and a goodbye
     python demo/make_demo_clip.py            # writes work/demo/demo-raw.mp4
     python -m shorts_captions work/demo/demo-raw.mp4 --name "Your Name" \
         --handle "@yourhandle" --mention "Google Drive=Every file in one place"
+
+The Spanish one:
+
+    python demo/make_demo_clip.py --lang es --out work/demo-es/demo-raw.mp4
+    python -m shorts_captions work/demo-es/demo-raw.mp4 --language es \
+        --name "Tu Nombre" --handle "@tuusuario" --mention Notion --mention Figma \
+        --mention CapCut --mention "Google Drive=Todo en un solo lugar"
 """
 from __future__ import annotations
 

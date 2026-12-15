@@ -6,7 +6,7 @@
 
 Convierte un video vertical sin editar en un short con subtítulos animados, en tu propia Mac y gratis.
 
-![Una presentadora dibujada habla mientras aparecen a tiempo los subtítulos, una caja de herramientas, una lista, una etiqueta y la tarjeta de cierre](assets/demo.gif)
+![Una presentadora dibujada habla mientras aparecen a tiempo los subtítulos, una caja de herramientas, una lista, una etiqueta y la tarjeta de cierre](assets/demo-es.gif)
 
 *El demo usa una presentadora dibujada y una voz de computadora leyendo un guion inventado. No sale ninguna persona ni grabación real.*
 

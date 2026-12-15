@@ -29,6 +29,14 @@ class Chunks(unittest.TestCase):
         self.assertEqual(words, [{"text": "Hello,", "start": 601.0, "end": 601.4}])
 
 
+class VocabPrompt(unittest.TestCase):
+    def test_names_become_a_finished_sentence(self):
+        self.assertEqual(tr.vocab_prompt(["Notion", " Figma "]), "Notion, Figma.")
+
+    def test_no_names_means_no_prompt(self):
+        self.assertIsNone(tr.vocab_prompt([]))
+
+
 class Transcribe(unittest.TestCase):
     def test_stubbed_run_merges_pieces_and_caches(self):
         work = Path(tempfile.mkdtemp())
