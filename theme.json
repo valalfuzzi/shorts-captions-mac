@@ -1,0 +1,14 @@
+{
+  "font": "fonts/Poppins-ExtraBold.ttf",
+  "font_secondary": "fonts/Poppins-SemiBold.ttf",
+  "caption_size": 68,
+  "caption_style": "plate",
+  "caption_uppercase": false,
+  "text": "#15151E",
+  "plate": "#FFFFFF",
+  "highlight": "#FFD84D",
+  "accent": "#6B5BFF",
+  "card": "#FFFFFF",
+  "tag_colors": ["#FFB4C8", "#9FE8D4", "#C7B8FF", "#FFD84D", "#9ED8FF"],
+  "shadow": 0.28
+}

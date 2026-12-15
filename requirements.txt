@@ -1,0 +1,3 @@
+# Apple Silicon Mac, Python 3.10 or newer. Also needs ffmpeg: brew install ffmpeg
+mlx-whisper>=0.4
+Pillow>=10.1

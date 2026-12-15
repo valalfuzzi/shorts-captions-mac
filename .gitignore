@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+out/
+work/
+*.mp4
+*.mov
+*.m4v
+*.wav
