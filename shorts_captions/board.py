@@ -149,8 +149,11 @@ def detect_checklist(words, *, language="en", min_items=3, max_items=4,
 
     def head_of(frag):
         # The first fragment carries the lead-in ("my kit is a tripod,"),
-        # and its item sits at the end, so look at the tail only.
-        heads = [x for x in frag[-max_frag_words:]
+        # and its item sits at the end, so look at the tail only. Later ones
+        # open with their item; a missing full stop can glue the next
+        # sentence after it, so look at the start.
+        near = frag[:max_frag_words] if items else frag[-max_frag_words:]
+        heads = [x for x in near
                  if len(strip_punct(x["text"])) >= 6
                  and not _is_verbish(x["text"], tails)
                  and fold(strip_punct(x["text"])) not in leads

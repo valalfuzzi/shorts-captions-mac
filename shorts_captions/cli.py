@@ -113,10 +113,10 @@ def main(argv=None):
         raise SystemExit(f"{video.name} has no sound, so there's nothing to caption.")
     print(f"video      {video.name} · {info['duration']:.1f}s")
 
-    from .transcribe import transcribe
+    from .transcribe import transcribe, vocab_prompt
     t0 = time.time()
     tr = transcribe(video, Path(a.work).expanduser() / video.stem, language=a.language,
-                    vocab=", ".join(parse_mentions(a.mention)[0]) or None)
+                    vocab=vocab_prompt(parse_mentions(a.mention)[0]))
     words, language = tr["words"], a.language or tr["language"]
     if not words:
         raise SystemExit("No speech found in this video.")

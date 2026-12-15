@@ -68,6 +68,13 @@ class Checklist(unittest.TestCase):
         labels = [i["label"] for i in board.detect_checklist(words)[0]["items"]]
         self.assertEqual(labels, ["itineraries", "museums", "concerts"])
 
+    def test_missing_full_stop_does_not_swallow_the_next_sentence(self):
+        words = words_from("Mi kit es un trípode, un micrófono, una lámpara y una libreta "
+                           "Después todo va a Google Drive Nos vemos la próxima semana")
+        runs = board.detect_checklist(words, language="es")
+        self.assertEqual([i["label"] for i in runs[0]["items"]],
+                         ["trípode", "micrófono", "lámpara", "libreta"])
+
     def test_spanish_list(self):
         words = words_from("Lo que hice fue organizar itinerarios, organizar museos, conciertos.")
         runs = board.detect_checklist(words, language="es")

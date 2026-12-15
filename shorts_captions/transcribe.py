@@ -68,6 +68,15 @@ def words_from_result(result: dict, offset: float = 0.0) -> list[dict]:
     return out
 
 
+def vocab_prompt(names) -> str | None:
+    """The names to spell right, written as a finished sentence.
+
+    Whisper copies the style of its prompt: a bare list with no full stop makes
+    it stop writing full stops, and the list detector needs them."""
+    names = [n.strip() for n in names if n and n.strip()]
+    return ", ".join(names) + "." if names else None
+
+
 def _fingerprint(video: Path, vocab: str | None = None) -> str:
     """Same file, same vocabulary -> same key. A new --mention list means a new
     transcript, because the vocabulary changes how names are spelled."""
