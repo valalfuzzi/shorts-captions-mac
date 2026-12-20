@@ -1,6 +1,6 @@
 [Español](README.es.md) · **English**
 
-![Shorts Captions for Mac](assets/banner-en.png)
+![Shorts Captions for Mac](assets/banner-en.gif)
 
 # shorts-captions-mac
 

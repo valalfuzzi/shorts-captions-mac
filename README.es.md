@@ -1,6 +1,6 @@
 **Español** · [English](README.md)
 
-![Subtítulos para shorts en tu Mac](assets/banner.png)
+![Subtítulos para shorts en tu Mac](assets/banner.gif)
 
 # Subtítulos para shorts en tu Mac
 
